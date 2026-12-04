@@ -1,6 +1,6 @@
 # ============================================================
-# UMA MUSUME ChatBot v3.0
-# Configuración de Git para el proyecto académico
+# UMA MUSUME ChatBot v7.0
+# Configuración de Git
 # ============================================================
 
 # 1. Entornos virtuales de Python
@@ -60,17 +60,3 @@ Desktop.ini
 
 # 10. Paquetes locales de distribución
 /UMA_MUSUME_CHATBOT*.zip
-
-# ============================================================
-# IMPORTANTE: conservar bajo control de versiones:
-# artifacts/      - Modelos entrenados (.joblib)
-# data/raw/       - Entrenamiento, prueba y refuerzo
-# data/game/      - Base de conocimiento CSV y JSON
-# data/source/    - Excel autorizado para compartir
-# data/versions/  - Versiones históricas
-# data/challenge/ - Evaluaciones adicionales
-# data/processed/ - Métricas y evidencias experimentales
-# docs/, src/, tests/, scripts/, notebooks/
-# README.md y requirements.txt
-# No guardar datos privados ni credenciales en estas carpetas.
-# ============================================================

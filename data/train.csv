@@ -1,0 +1,891 @@
+texto,intencion
+¿Cuál es la umamusume más fácil de entrenar?,uma_facil_entrenar
+¿Qué uma me conviene para empezar a entrenar?,uma_facil_entrenar
+Dime una chica caballo sencilla de criar,uma_facil_entrenar
+¿Con qué personaje me recomiendan empezar?,uma_facil_entrenar
+Quiero una uma que no me dé muchos problemas en la carrera,uma_facil_entrenar
+¿Cuál es la mejor uma para principiantes?,uma_facil_entrenar
+Recomiéndame una uma fácil de sacar adelante,uma_facil_entrenar
+¿A quién debería entrenar primero siendo nuevo?,uma_facil_entrenar
+¿Qué umas son buenas para novatos?,uma_facil_entrenar
+¿Hay alguna uma fácil de llevar hasta el final del modo carrera?,uma_facil_entrenar
+"Soy nuevo, ¿qué personaje elijo para mi primera carrera?",uma_facil_entrenar
+¿Qué uma tiene los objetivos de carrera más fáciles?,uma_facil_entrenar
+"quiero entrenar a alguien facil, ¿quién?",uma_facil_entrenar
+¿Con qué uma es más difícil perder las carreras objetivo?,uma_facil_entrenar
+¿Cuál personaje es el más amigable para principiantes?,uma_facil_entrenar
+Dame opciones de umas con poca dificultad,uma_facil_entrenar
+¿Quién es la mejor candidata para mi primer entrenamiento?,uma_facil_entrenar
+¿Oguri Cap es buena para empezar?,uma_facil_entrenar
+Necesito un personaje fácil para pasar el modo carrera,uma_facil_entrenar
+¿Existe alguna uma recomendada para quienes recién empiezan?,uma_facil_entrenar
+¿Con quién tendré menos dolores de cabeza al entrenar?,uma_facil_entrenar
+uma facil de entrenar pls,uma_facil_entrenar
+¿Para qué sirve cada stat?,stats_funcion
+¿Qué hace la velocidad en una uma?,stats_funcion
+Explícame los cinco atributos de las umas,stats_funcion
+¿Para qué sirve el stamina?,stats_funcion
+¿Qué significa Power en el juego?,stats_funcion
+¿Qué hace la estadística de Guts?,stats_funcion
+¿Y el Wit para qué es?,stats_funcion
+¿Qué diferencia hay entre Speed y Power?,stats_funcion
+¿Cuáles son las estadísticas de una uma?,stats_funcion
+¿Qué representa cada barra de estadística?,stats_funcion
+¿Qué hace cada estadística en la carrera?,stats_funcion
+¿Para qué sirve la resistencia?,stats_funcion
+¿Qué influye la inteligencia de mi personaje?,stats_funcion
+¿Cómo afectan los stats al desempeño en una carrera?,stats_funcion
+"Quiero entender qué significan Speed, Stamina, Power, Guts y Wit",stats_funcion
+¿Qué stat es el más importante?,stats_funcion
+¿Por qué necesito Stamina?,stats_funcion
+¿Sirve de algo subir Guts?,stats_funcion
+¿Para qué sirve la potencia en las carreras?,stats_funcion
+¿El Wit afecta a las habilidades?,stats_funcion
+dime que hacen las estadisticas,stats_funcion
+"¿Para qué sirven los números de velocidad, resistencia y demás?",stats_funcion
+¿Qué son las cartas de soporte?,cartas_soporte
+¿Para qué sirven las support cards?,cartas_soporte
+Explícame las cartas de apoyo,cartas_soporte
+¿Cuántas cartas de soporte puedo llevar a un entrenamiento?,cartas_soporte
+¿Qué tipos de cartas de soporte hay?,cartas_soporte
+¿Qué es una carta SSR de soporte?,cartas_soporte
+¿Qué hace una carta de tipo amigo?,cartas_soporte
+¿Cómo funcionan las cartas de soporte en el entrenamiento?,cartas_soporte
+¿Qué significa que una carta sea de tipo Speed?,cartas_soporte
+¿Las cartas de soporte me dan bonificaciones?,cartas_soporte
+¿Por qué aparecen personajes en mis entrenamientos?,cartas_soporte
+¿Para qué sirven las tarjetas de apoyo?,cartas_soporte
+"¿Qué diferencia hay entre una carta R, SR y SSR?",cartas_soporte
+¿Para qué usan los jugadores las cartas de apoyo?,cartas_soporte
+Cómo ayudan las cartas a mi personaje al entrenar,cartas_soporte
+¿Qué es el mazo de apoyo?,cartas_soporte
+¿Qué es el vínculo con las cartas?,cartas_soporte
+Necesito saber qué hacen las cartas de soporte,cartas_soporte
+¿Las cartas de soporte son obligatorias?,cartas_soporte
+¿Qué aportan las cartas al modo carrera?,cartas_soporte
+¿Qué son esas cartas que se eligen antes de empezar la carrera?,cartas_soporte
+¿Cuáles son las cartas de soporte más recomendadas?,cartas_recomendadas
+¿Qué cartas debería llevar en mi mazo?,cartas_recomendadas
+Dime qué cartas son buenas para URA Finale,cartas_recomendadas
+¿Qué cartas conviene usar en Unity Cup?,cartas_recomendadas
+¿Cuál es la mejor carta de velocidad?,cartas_recomendadas
+¿Qué cartas de soporte son las mejores ahora?,cartas_recomendadas
+Recomiéndame cartas SSR para mi equipo,cartas_recomendadas
+¿Qué cartas de stamina valen la pena?,cartas_recomendadas
+¿Cuáles son las mejores cartas para un principiante?,cartas_recomendadas
+¿Qué carta de amigo me recomiendas?,cartas_recomendadas
+Arma un mazo de cartas recomendado,cartas_recomendadas
+¿Qué cartas uso para el primer escenario?,cartas_recomendadas
+¿Cuáles son las cartas top del segundo escenario?,cartas_recomendadas
+¿Hay cartas SR que sirvan?,cartas_recomendadas
+¿Qué carta de Wit es buena?,cartas_recomendadas
+¿Con qué cartas me conviene entrenar?,cartas_recomendadas
+¿Cuál es la mejor combinación de cartas?,cartas_recomendadas
+Dime una lista de cartas buenas,cartas_recomendadas
+¿Qué cartas de poder recomiendan?,cartas_recomendadas
+¿En qué cartas debería gastar mis tiradas?,cartas_recomendadas
+tier list de cartas de soporte,cartas_recomendadas
+¿Qué significan las distancias de los personajes?,distancias_aptitudes
+"¿Qué quiere decir Sprint, Mile, Media y Larga?",distancias_aptitudes
+¿Qué son las aptitudes de una uma?,distancias_aptitudes
+"¿Qué significan las letras A, B, C que aparecen junto a la distancia?",distancias_aptitudes
+¿Cuántos metros es una distancia corta?,distancias_aptitudes
+¿Qué es una carrera de milla?,distancias_aptitudes
+¿Qué significa que mi uma tenga aptitud S en distancia?,distancias_aptitudes
+¿Qué quiere decir que una uma sea de larga distancia?,distancias_aptitudes
+¿Qué tan importante es la aptitud de distancia?,distancias_aptitudes
+¿Qué son los estilos de carrera?,distancias_aptitudes
+¿Qué es un Escapista o un Líder en las carreras?,distancias_aptitudes
+Explícame qué es Turf y Dirt,distancias_aptitudes
+¿Qué diferencia hay entre pasto y tierra?,distancias_aptitudes
+¿Qué significan las aptitudes de pista?,distancias_aptitudes
+¿Qué significa F o G en una aptitud?,distancias_aptitudes
+¿Por qué mi uma tiene aptitud mala en distancia media?,distancias_aptitudes
+¿Cómo se leen las aptitudes del personaje?,distancias_aptitudes
+¿Cuántos metros mide una carrera media?,distancias_aptitudes
+¿Para qué sirve saber la distancia de mi uma?,distancias_aptitudes
+¿Qué es eso de Late Surger y End Closer?,distancias_aptitudes
+que es la aptitud de una uma,distancias_aptitudes
+¿Qué tipo de distancia y en qué pista debería correr mi personaje?,distancia_pista_recomendada
+¿En qué distancia debo inscribir a mi uma?,distancia_pista_recomendada
+¿Mi uma debe correr en pasto o en tierra?,distancia_pista_recomendada
+¿Cómo sé en qué pista le va mejor a mi personaje?,distancia_pista_recomendada
+¿Qué carreras me conviene correr con esta uma?,distancia_pista_recomendada
+¿Qué distancia es mejor para mi personaje?,distancia_pista_recomendada
+¿En qué distancia gana más fácil mi uma?,distancia_pista_recomendada
+"Mi uma es mala en tierra, ¿dónde la pongo a correr?",distancia_pista_recomendada
+¿Cuál es la mejor pista para una uma con aptitud A en milla?,distancia_pista_recomendada
+¿Debería entrenar a mi uma para sprint o para larga?,distancia_pista_recomendada
+¿Qué estilo de carrera le conviene a mi personaje?,distancia_pista_recomendada
+¿Dónde debería competir mi personaje?,distancia_pista_recomendada
+¿Qué stats subir según la distancia?,distancia_pista_recomendada
+¿Qué tipo de carreras elijo para mi uma?,distancia_pista_recomendada
+¿A qué distancia le saco más provecho a mi personaje?,distancia_pista_recomendada
+¿Cómo elijo pista y distancia para mi uma?,distancia_pista_recomendada
+"Mi uma tiene A en media y B en larga, ¿cuál escojo?",distancia_pista_recomendada
+¿Es mejor que corra en pasto o en tierra?,distancia_pista_recomendada
+Quiero saber dónde correr con mi personaje,distancia_pista_recomendada
+¿Qué distancia me recomiendas para una uma con poco stamina?,distancia_pista_recomendada
+¿En qué tipo de carrera luce más mi uma?,distancia_pista_recomendada
+"¿Para qué sirven los zapatos, estandartes y relojes que me dan al ganar?",recompensas_items
+¿Para qué son los zapatos de carrera?,recompensas_items
+¿Qué hago con los estandartes?,recompensas_items
+¿Para qué sirve el reloj despertador?,recompensas_items
+¿Qué son las bandas de ganador?,recompensas_items
+¿Para qué sirven los premios de las carreras?,recompensas_items
+¿Qué objetos me dan por ganar una carrera?,recompensas_items
+¿Cómo uso el reloj para repetir una carrera?,recompensas_items
+¿Qué pasa si pierdo una carrera objetivo?,recompensas_items
+¿Los zapatos se pueden gastar?,recompensas_items
+¿Dónde consigo estandartes?,recompensas_items
+¿Para qué sirve el alarm clock?,recompensas_items
+¿Qué recompensas dan las carreras G1?,recompensas_items
+¿Qué son los sashes?,recompensas_items
+¿Cómo consigo más zapatos?,recompensas_items
+¿Para qué sirven los objetos que caen al terminar una carrera?,recompensas_items
+¿Debo guardar los relojes o usarlos?,recompensas_items
+¿Qué hacen los racing shoes?,recompensas_items
+¿Para qué se ocupan los objetos de mejora de potencial?,recompensas_items
+¿Qué recompensa obtengo al ganar una G1?,recompensas_items
+¿Para qué quiero los relojes?,recompensas_items
+¿Cuál es el mejor escenario para empezar a jugar?,mejor_escenario
+¿Por cuál escenario empiezo?,mejor_escenario
+¿Qué diferencia hay entre URA Finale y Unity Cup?,mejor_escenario
+¿Es mejor URA Finale o Unity Cup para un novato?,mejor_escenario
+¿Qué escenarios hay en el modo carrera?,mejor_escenario
+¿En qué escenario debo gastar mis primeras partidas?,mejor_escenario
+¿Qué es Unity Cup?,info_escenario
+¿Qué es URA Finale?,info_escenario
+¿Cuál escenario es más fácil?,mejor_escenario
+¿Qué escenario recomiendan para aprender el juego?,mejor_escenario
+¿Cuál es el escenario más sencillo de completar?,mejor_escenario
+¿Debo empezar con Unity Cup?,mejor_escenario
+¿Qué trae de nuevo Unity Cup?,info_escenario
+¿Cuántos escenarios hay disponibles?,mejor_escenario
+¿Cuál escenario conviene para subir stats altos?,mejor_escenario
+¿Por qué se recomienda URA Finale al inicio?,mejor_escenario
+¿Aoharu Hai es lo mismo que Unity Cup?,info_escenario
+¿Cuándo debo pasar al segundo escenario?,mejor_escenario
+Dime qué escenario elegir primero,mejor_escenario
+¿El primer escenario es muy difícil?,mejor_escenario
+¿Qué cambia entre los dos escenarios?,mejor_escenario
+¿Para qué sirven las herencias?,herencias
+¿Qué es la herencia de umas?,herencias
+¿Cómo funciona la herencia?,herencias
+¿Qué son las chispas?,herencias
+¿Para qué sirven los padres en la carrera?,herencias
+¿Qué es el legado?,herencias
+¿Cómo heredo habilidades de otra uma?,herencias
+¿Qué pasa si uso una uma ya entrenada como padre?,herencias
+"¿Qué son las chispas azules, rosas y verdes?",herencias
+¿Qué es heredar aptitudes?,herencias
+¿Por qué debo elegir padres antes de entrenar?,herencias
+¿Qué parentesco entre umas me conviene?,herencias
+¿Qué ventaja da usar una uma anterior como herencia?,herencias
+¿Cómo mejoro a mi uma con las herencias?,herencias
+¿Para qué sirve el sistema de legacy?,herencias
+¿Qué son los sparks?,herencias
+¿Se pueden heredar stats?,herencias
+¿Qué aporta una uma prestada de un amigo?,herencias
+¿Qué es la herencia y cómo se usa?,herencias
+¿Cómo funcionan los padres de una uma?,herencias
+¿Qué sentido tiene heredar de otra uma?,herencias
+¿Qué tipos de habilidades debo comprar con mis puntos?,habilidades_comprar
+¿En qué gasto los puntos de habilidad?,habilidades_comprar
+¿Cuáles habilidades me recomiendan comprar?,habilidades_comprar
+¿Cómo funcionan los puntos de habilidad?,habilidades_comprar
+¿Qué habilidades son prioridad?,habilidades_comprar
+¿Qué habilidades sirven para carreras largas?,habilidades_comprar
+¿Vale la pena comprar habilidades doradas?,habilidades_comprar
+¿Qué son las habilidades de aceleración?,habilidades_comprar
+¿Qué habilidades de recuperación me convienen?,habilidades_comprar
+¿Cómo compro habilidades?,habilidades_comprar
+¿Cuándo debo gastar mis puntos de skill?,habilidades_comprar
+¿Qué son las habilidades únicas?,habilidades_comprar
+¿Para qué sirve comprar habilidades?,habilidades_comprar
+¿Cuáles son las mejores habilidades para mi uma?,habilidades_comprar
+¿Qué habilidades compro antes de la final?,habilidades_comprar
+¿Cómo reduzco el costo de las habilidades?,habilidades_comprar
+¿Qué son los hints de habilidades?,habilidades_comprar
+¿Qué habilidades pasivas existen?,habilidades_comprar
+¿Debo guardar puntos o comprar de inmediato?,habilidades_comprar
+¿Qué habilidades me convienen según mi estilo de carrera?,habilidades_comprar
+¿Con qué habilidades gana más mi uma?,habilidades_comprar
+¿Cómo subo de nivel mis cartas y personajes?,subir_nivel
+¿Cómo mejoro mis cartas de soporte?,subir_nivel
+¿Cómo subo el nivel de una carta de soporte?,subir_nivel
+¿Cómo hago más fuerte a mi personaje?,subir_nivel
+¿Para qué sirven los puntos de apoyo?,subir_nivel
+¿Cómo aumento el nivel de potencial?,subir_nivel
+¿Qué es el límite de nivel de una carta?,subir_nivel
+¿Cómo rompo el límite de mis cartas?,subir_nivel
+¿Qué hago con las cartas repetidas?,subir_nivel
+¿Cómo mejoro el talento de una uma?,subir_nivel
+¿Qué es el nivel de despertar?,subir_nivel
+¿Cómo subo de estrellas a mi personaje?,subir_nivel
+¿Con qué subo mis cartas SSR?,subir_nivel
+¿Cómo mejoro a mi uma fuera del modo carrera?,subir_nivel
+¿Cómo desbloqueo el potencial de mi uma?,subir_nivel
+¿Cómo evolucionan mis cartas?,subir_nivel
+¿Qué materiales necesito para subir de nivel?,subir_nivel
+¿Cuál es la forma de mejorar a mis personajes?,subir_nivel
+¿Cómo subo los niveles de mis personajes y cartas de forma eficiente?,subir_nivel
+¿Por qué no puedo subir más mi carta?,subir_nivel
+¿Las cartas duplicadas sirven para algo?,subir_nivel
+Explícame más,pedir_mas_detalle
+Dame un ejemplo,pedir_mas_detalle
+¿Puedes profundizar?,pedir_mas_detalle
+¿Y eso cómo funciona?,pedir_mas_detalle
+"No entendí, explícalo de otra forma",pedir_mas_detalle
+¿Me das más detalles?,pedir_mas_detalle
+¿Y qué más?,pedir_mas_detalle
+¿Cómo así?,pedir_mas_detalle
+Continúa por favor,pedir_mas_detalle
+¿Puedes darme un ejemplo?,pedir_mas_detalle
+¿Y cuál me recomiendas?,pedir_mas_detalle
+¿Y en el segundo escenario?,pedir_mas_detalle
+¿Y eso es igual en Unity Cup?,pedir_mas_detalle
+Cuéntame más sobre eso,pedir_mas_detalle
+No me quedó claro,pedir_mas_detalle
+¿Hay algo más que deba saber de eso?,pedir_mas_detalle
+Amplía la respuesta,pedir_mas_detalle
+Más información sobre ese tema,pedir_mas_detalle
+"Y de ese tema, ¿qué más?",pedir_mas_detalle
+Dame detalles,pedir_mas_detalle
+"No lo entendí, ¿podrías repetirlo?",pedir_mas_detalle
+Hola,saludo
+Buenas,saludo
+Hey,saludo
+¿Qué tal?,saludo
+Buenos días,saludo
+Buenas tardes,saludo
+Buenas noches,saludo
+Hola chatbot,saludo
+holi,saludo
+¿Cómo estás?,saludo
+"Hola, ¿me puedes ayudar?",saludo
+Saludos,saludo
+¿Qué onda?,saludo
+Hola entrenador,saludo
+Ey,saludo
+Hello,saludo
+"Hola, quiero preguntar algo",saludo
+Buen día,saludo
+"Hola, ¿estás ahí?",saludo
+Hola asistente,saludo
+Hi,saludo
+Adiós,despedida
+Hasta luego,despedida
+Nos vemos,despedida
+Gracias,despedida
+Eso es todo,despedida
+Chao,despedida
+Bye,despedida
+Hasta pronto,despedida
+Muchas gracias,despedida
+Ya no tengo más preguntas,despedida
+Me voy,despedida
+Gracias por la ayuda,despedida
+Hasta la próxima,despedida
+Eso es todo por hoy,despedida
+Cuídate,despedida
+Nos vemos luego,despedida
+"Listo, gracias",despedida
+Me despido,despedida
+"Gracias, adiós",despedida
+Que tengas buen día,despedida
+"Fue de mucha ayuda, gracias",despedida
+¿Cuál es la capital de Francia?,fuera_dominio
+¿Quién ganó el mundial?,fuera_dominio
+Dame una receta de pasta,fuera_dominio
+¿Cómo está el clima hoy?,fuera_dominio
+¿Cómo reparo mi computadora?,fuera_dominio
+Cuéntame un chiste,fuera_dominio
+¿Cuál es la mejor pizza?,fuera_dominio
+¿Qué es la fotosíntesis?,fuera_dominio
+Recomiéndame una película,fuera_dominio
+¿Cuál es el mejor teléfono?,fuera_dominio
+¿Cuánto cuesta un boleto de avión?,fuera_dominio
+Háblame de Pokémon,fuera_dominio
+¿Cómo gano en Genshin Impact?,fuera_dominio
+¿Cuál es el mejor equipo de futbol?,fuera_dominio
+Ayúdame con mi tarea de matemáticas,fuera_dominio
+¿Quién es el presidente de México?,fuera_dominio
+¿Cómo hago una página web?,fuera_dominio
+¿Qué hora es?,fuera_dominio
+¿Cuáles son los personajes de Fate Grand Order?,fuera_dominio
+¿Cómo se apuesta en carreras de caballos de verdad?,fuera_dominio
+¿Qué cartas existen en Yu-Gi-Oh?,fuera_dominio
+¿Qué aptitudes tiene Special Week?,info_personaje
+Dime las aptitudes de Gold Ship,info_personaje
+¿En qué crece más Oguri Cap?,info_personaje
+¿Cuáles son los objetivos de Mejiro McQueen?,info_personaje
+¿Qué crecimiento de stats tiene Tokai Teio?,info_personaje
+Háblame de Rice Shower,info_personaje
+¿Cuáles son las letras de aptitud de Silence Suzuka?,info_personaje
+¿Cuántos puntos de Speed necesita Vodka para los objetivos?,info_personaje
+¿Qué stats debo subir con Daiwa Scarlet?,info_personaje
+¿Cómo es Kitasan Black?,info_personaje
+Muéstrame la ficha de Air Groove,info_personaje
+¿Cuál es el bono de crecimiento de Nice Nature?,info_personaje
+¿Qué objetivos de stats pide Haru Urara?,info_personaje
+¿Qué meta de Wit tiene Seiun Sky?,info_personaje
+¿Qué porcentaje de crecimiento tiene Mihono Bourbon?,info_personaje
+información de Grass Wonder,info_personaje
+¿Qué datos tiene Maruzensky?,info_personaje
+¿Cuál es el crecimiento de Super Creek?,info_personaje
+¿Qué aptitudes de pista tiene Taiki Shuttle?,info_personaje
+Dame los datos de King Halo,info_personaje
+¿Qué stats necesita Agnes Tachyon para sus metas?,info_personaje
+¿Qué sé de Narita Brian?,info_personaje
+¿Qué hace la carta de Kitasan Black?,info_carta
+¿Cómo es la carta SSR de Fine Motion?,info_carta
+¿Qué bonos da Super Creek con límite máximo?,info_carta
+¿Qué habilidad trae la carta de Nice Nature?,info_carta
+¿Vale la pena la carta de Silence Suzuka?,info_carta
+¿Qué da Riko Kashimoto en Unity Cup?,info_carta
+¿Qué tipo es la carta de Vodka?,info_carta
+¿Cuál es el bono de amistad de Biko Pegasus?,info_carta
+¿Qué cambia en la carta de Satono Diamond al llegar a MLB?,info_carta
+¿Qué es la 3LB de Kitasan Black?,info_carta
+¿Sirve la carta de Tazuna Hayakawa?,info_carta
+¿Qué habilidad tiene la carta de Rice Shower?,info_carta
+¿Qué eficiencia de entrenamiento da Fine Motion?,info_carta
+¿Cuánto Race Bonus da la carta de Manhattan Cafe?,info_carta
+Dime los datos de la carta de Haru Urara,info_carta
+¿Es buena la carta de Mejiro McQueen sin romper límite?,info_carta
+¿Qué da Aoi Kiryuin?,info_carta
+¿Para qué escenario es la carta de Seiun Sky?,info_carta
+¿Qué prioridad de especialidad tiene Sakura Bakushin O?,info_carta
+¿Qué diferencia hay entre la carta R y SSR de Riko Kashimoto?,info_carta
+¿Qué trae la carta de Ines Fujin con el límite máximo?,info_carta
+¿En qué distancia debería correr Gold Ship?,distancia_pista_recomendada
+¿Dónde conviene que compita Oguri Cap?,distancia_pista_recomendada
+¿Special Week va mejor en pasto o en tierra?,distancia_pista_recomendada
+¿Qué pista le queda a Haru Urara?,distancia_pista_recomendada
+¿Gold Ship es fácil de entrenar?,uma_facil_entrenar
+¿Vodka es buena para principiantes?,uma_facil_entrenar
+q uma me recomiendas pa empezar sin batallar,uma_facil_entrenar
+"pa q sirve spd, sta y pow en las carreras",stats_funcion
+no entiendo bien la diferencia entre guts y wit,stats_funcion
+q pasa si le subo pura velocidad y nada de estamina,stats_funcion
+como funciona el mazo de support cards,cartas_soporte
+q significa q una carta sea ssr o sr,cartas_soporte
+pa q sirven las cartas de apoyo cuando entreno,cartas_soporte
+cuantas cartas de soporte se llevan por run,cartas_soporte
+q cartas rifan mas en unity cup,cartas_recomendadas
+pasame un mazo bueno de cartas speed y stamina,cartas_recomendadas
+cuales son las mejores support cards pa ura finale,cartas_recomendadas
+q cartas sr valen la pena subir,cartas_recomendadas
+q significa tener letra a o s en turf y mile,distancias_aptitudes
+"diferencia entre front runner, pace, late y end",distancias_aptitudes
+cuanto mide una carrera medium y long,distancias_aptitudes
+q pasa si corro en dirt con aptitud g,distancias_aptitudes
+pa q sirven los alarm clocks y los sashes,recompensas_items
+donde se gastan los racing shoes q dan al ganar,recompensas_items
+q me dan si gano una carrera g1,recompensas_items
+como consigo mas relojes pa repetir carreras,recompensas_items
+en que se parecen y en que se distinguen ura y aoharu,mejor_escenario
+cual escenario me conviene mas si soy nuevo,mejor_escenario
+"q onda con unity cup, es mas dificil q ura finale",mejor_escenario
+en q escenario se sacan mejores stats,mejor_escenario
+como funciona la erencia y los sparks azules,herencias
+pa q sirven las chispas rosas y verdes de los padres,herencias
+como uso el legacy de un amigo antes de entrenar,herencias
+q son las estrellas de herencia al terminar una run,herencias
+q skills me conviene comprar con los puntos,habilidades_comprar
+valen la pena las abilidaddes doradas o mejor blancas,habilidades_comprar
+q habilidades de recuperacion sirven pa larga distancia,habilidades_comprar
+como se usan los hints pa q salgan mas baratas las skills,habilidades_comprar
+como hago limit break a una carta repetida,subir_nivel
+pa q sirven los puntos de apoyo en las cartas,subir_nivel
+como subo el potencial y despertar de mi personage,subir_nivel
+q hago con los duplicados de cartas ssr,subir_nivel
+pasame las aptitudes y crecimiento de Haru Urara,info_personaje
+que numeros de stats exige Mihono Bourbon en sus metas,info_personaje
+como anda Curren Chan en sprint y mile,info_personaje
+q bonos da Kitasan Black en mlb vs 3lb,info_carta
+pasame los stats de la carta de Fine Motion,info_carta
+q tan buena es Super Creek a 0lb,info_carta
+q prioridad de especialidad tiene Sweep Tosho sr,info_carta
+aver explicame un poco mas de eso,pedir_mas_detalle
+como funciona eso q me acabas de decir,pedir_mas_detalle
+dame mas info sobre ese tema pls,pedir_mas_detalle
+"no te entendi bien, me das un ejemplo",pedir_mas_detalle
+q onda bot,saludo
+"hola q tal, me ayudas con umamusume",saludo
+"buenas tardes, tienes info del juego",saludo
+hey q onda,saludo
+"va q va muchas gracias, nos vemos",despedida
+listo bro gracias por la info,despedida
+"sale pues, ahi luego te pregunto mas",despedida
+"ya quedo claro todo, gracias bye",despedida
+quien va a ganar la champions este año,fuera_dominio
+pasame codigo en python para ordenar una lista,fuera_dominio
+cuanto cuesta el dolar hoy en mexico,fuera_dominio
+q me recomiendas ver en netflix hoy,fuera_dominio
+que uma me recomiendas para aprender ura finale,uma_facil_entrenar
+cual corredora es mas amigable si voy empezando en el juego,uma_facil_entrenar
+dime personajes recomendados para principiantes en carreras cortas,uma_facil_entrenar
+con que uma es mas sencillo ganar la final por primera vez,uma_facil_entrenar
+personajes faciles de criar sin tener buenas cartas,uma_facil_entrenar
+como influye el wit en la activacion de habilidades,stats_funcion
+que pasa en carrera si me falta stamina en distancia media,stats_funcion
+para que sirve subir guts si ya tengo buena velocidad,stats_funcion
+cual es el rol de power al acelerar en curvas y pendientes,stats_funcion
+explicame la importancia de cada stat en ura finale y unity cup,stats_funcion
+como funcionan los entrenamientos arcoiris con las cartas de apoyo,cartas_soporte
+que diferencia hay entre llevar cartas r sr y ssr en el deck,cartas_soporte
+para que sirve subir la amistad con las cartas de soporte,cartas_soporte
+que aportan las cartas tipo amigo como riko o tazuna,cartas_soporte
+explicame como se arma un mazo de seis cartas de soporte,cartas_soporte
+armame un mazo free 2 play para unity cup,cartas_recomendadas
+cuales sr son las que funcionan bien en unity cup,cartas_recomendadas
+que cartas sr le sirven a silence suzuka para correr de front,cartas_recomendadas
+recomiendame un deck f2p sin cartas ssr para oguri cap,cartas_recomendadas
+mejores cartas de soporte para entrenar un front runner en unity cup,cartas_recomendadas
+que significa que una uma tenga aptitud a en turf y mile,distancias_aptitudes
+cual es la diferencia entre correr de front runner y pace chaser,distancias_aptitudes
+cuantos metros abarca cada categoria de distancia en el juego,distancias_aptitudes
+como afecta tener letra c o d en el estilo de carrera,distancias_aptitudes
+explicame los cuatro estilos de carrera y las superficies,distancias_aptitudes
+en que distancia y estilo conviene entrenar a silence suzuka,distancia_pista_recomendada
+donde rinde mejor oguri cap segun sus aptitudes,distancia_pista_recomendada
+mi uma tiene a en milla y b en media donde la inscribo,distancia_pista_recomendada
+que pista y distancia le quedan mejor a smart falcon,distancia_pista_recomendada
+como elijo el estilo ideal para mi personaje antes de correr,distancia_pista_recomendada
+para que se utilizan los sashes que gano en carreras g1,recompensas_items
+en que momento conviene gastar un alarm clock,recompensas_items
+donde consigo mas racing shoes para subir potencial,recompensas_items
+que objetos dan al completar carreras objetivo en el modo carrera,recompensas_items
+diferencia entre zapatos estandartes y relojes despertadores,recompensas_items
+que mecanicas nuevas agrega unity cup frente a ura finale,info_escenario
+conviene jugar ura finale antes de pasar a aoharu cup,mejor_escenario
+cual de los dos primeros escenarios da mas stats al entrenar,mejor_escenario
+explicame como funcionan los equipos en unity cup,info_escenario
+que escenario recomiendas para farmear chispas siendo novato,mejor_escenario
+como elegir buenos padres para heredar stats y aptitudes,herencias
+que diferencia hay entre chispas azules rosas y verdes,herencias
+para que sirven las chispas blancas al terminar una partida,herencias
+como funciona el prestamo de legado de otro jugador,herencias
+cuando se activan las herencias durante los tres años de carrera,herencias
+que skills son prioridad para una corredora de larga distancia,habilidades_comprar
+conviene comprar habilidades doradas o varias normales,habilidades_comprar
+como funcionan los descuentos por hints al comprar skills,habilidades_comprar
+que habilidades de aceleracion sirven para estilo front,habilidades_comprar
+cuando es mejor gastar los puntos de habilidad acumulados,habilidades_comprar
+como hago limit break a una carta sr o ssr repetida,subir_nivel
+que materiales pide subir el nivel de potencial de una uma,subir_nivel
+para que sirven los puntos de apoyo en las cartas de soporte,subir_nivel
+como subo el nivel de despertar y talento de mi personaje,subir_nivel
+que hago con las copias duplicadas de cartas de apoyo,subir_nivel
+dame los bonos de crecimiento y metas de oguri cap,info_personaje
+cuales son las aptitudes y objetivos de silence suzuka,info_personaje
+muestrame la ficha completa de daiwa scarlet,info_personaje
+en que stats tiene bono de crecimiento sakura bakushin o,info_personaje
+que stats objetivos pide mejiro mcqueen en carrera,info_personaje
+que bonos da riko kashimoto ssr en unity cup,info_carta
+que tan buena es sweep tosho sr al maximo nivel,info_carta
+dime la habilidad y bonos de kitasan black a 3lb y mlb,info_carta
+que aporta fine motion ssr en entrenamiento de wit,info_carta
+sirve la carta r de riko kashimoto si no tengo la ssr,info_carta
+ampliame un poco mas esa explicacion del juego,pedir_mas_detalle
+dame mas detalles sobre ese personaje o carta,pedir_mas_detalle
+explicame mejor como se aplica eso en carrera,pedir_mas_detalle
+puedes darme un ejemplo practico de lo que dijiste,pedir_mas_detalle
+y en el caso de unity cup como funciona eso,pedir_mas_detalle
+hola buenas tardes quiero consultar sobre umamusume,saludo
+que onda asistente me ayudas con mi entrenamiento,saludo
+buenos dias bot listo para armar un mazo,saludo
+hola que tal tienes informacion de cartas y umas,saludo
+ey buenas me puedes orientar en el juego,saludo
+muchas gracias por toda la ayuda nos vemos luego,despedida
+ya quedo claro todo gracias por orientarme adios,despedida
+sale pues gracias bro ahi nos vemos,despedida
+listo con eso ya puedo entrenar gracias bye,despedida
+es todo por ahora muchas gracias hasta pronto,despedida
+porque ella no me ama,fuera_dominio
+me siento triste y desmotivado hoy,fuera_dominio
+cuanto es ciento veinticinco por ocho,fuera_dominio
+recomiendame una serie o anime para ver este fin de semana,fuera_dominio
+como arreglo un error de permisos en windows powershell,fuera_dominio
+quien es Oguri Cap,info_personaje
+quien es esa tal Tokai Teio,info_personaje
+sabes quien es Mejiro McQueen,info_personaje
+que es Special Week,info_personaje
+que tipo de uma es Kitasan Black,info_personaje
+me interesa conocer a Maruzensky,info_personaje
+platicame sobre Symboli Rudolf,info_personaje
+hablame un poco de Matikane Tannhauser,info_personaje
+cuentame sobre Air Groove,info_personaje
+cuentame de Smart Falcon,info_personaje
+info de Taiki Shuttle,info_personaje
+busca info sobre El Condor Pasa,info_personaje
+necesito informacion de Vodka,info_personaje
+dame info de Satono Diamond,info_personaje
+informacion sobre Mejiro Ryan,info_personaje
+quiero saber mas de Grass Wonder,info_personaje
+que sabes de Agnes Tachyon,info_personaje
+dime todo sobre Seiun Sky,info_personaje
+a que stats debo llegar con Symboli Rudolf,info_personaje
+cuales son las estadisticas ideales para entrenar a Special Week,info_personaje
+que meta de stats tiene Air Groove,info_personaje
+cuanto de speed y stamina necesita El Condor Pasa,info_personaje
+cuales son las estadisticas a las que tengo que llegar con Kitasan Black,info_personaje
+que stats necesito para cumplir los objetivos de Tokai Teio,info_personaje
+a que stats tengo que llegar con ella,info_personaje
+que stats necesita para sus objetivos,info_personaje
+armame un mazo para Rice Shower,cartas_recomendadas
+armame un mazo f2p para Special Week,cartas_recomendadas
+hazme un mazo para Tokai Teio en unity cup,cartas_recomendadas
+quiero un deck para Mejiro McQueen en ura finale,cartas_recomendadas
+ayudame a armar un mazo con cartas sr para Gold Ship,cartas_recomendadas
+mejores cartas para Air Groove,cartas_recomendadas
+mejores cartas para Symboli Rudolf en la unity cup,cartas_recomendadas
+que cartas me recomiendas para Kitasan Black,cartas_recomendadas
+que cartas uso para entrenar a Grass Wonder en ura finale,cartas_recomendadas
+cuales cartas me sirven para entrenar a Taiki Shuttle,cartas_recomendadas
+"si la entreno en unity cup, que cartas le pongo",cartas_recomendadas
+"y si la quiero entrenar en la ura final, que cartas me recomiendas",cartas_recomendadas
+"si no tengo las ssr, por cuales las puedo cambiar",cartas_recomendadas
+que cartas sr puedo usar si no tengo ssr,cartas_recomendadas
+que sr uso en lugar de las ssr,cartas_recomendadas
+cuales son los reemplazos sr de las cartas ssr,cartas_recomendadas
+"no tengo todas las cartas ssr, que sr me recomiendas",cartas_recomendadas
+"no tengo cartas ssr, que me recomiendas para Agnes Tachyon",cartas_recomendadas
+que cartas gratis puedo usar para largas,cartas_recomendadas
+cartas f2p para distancia larga con estilo pace,cartas_recomendadas
+cartas f2p para entrenar a El Condor Pasa en unity cup,cartas_recomendadas
+"quiero entrenar a Maruzensky en ura finale, que cartas me recomiendas si solo tengo sr",cartas_recomendadas
+"quiero entrenar a una Tokai Teio en unity cup, cuales cartas uso si no tengo todas las ssr",cartas_recomendadas
+que cartas me recomiendas para una uma de estilo late en unity cup,cartas_recomendadas
+cuales cartas conviene llevar para una uma de distancia larga,cartas_recomendadas
+cartas buenas para mile con estilo front sin ssr,cartas_recomendadas
+que cartas me recomiendas pa entrenar a Satono Diamond en unity cup,cartas_recomendadas
+quee cartas sr me recomiendas pa entrenar en ura final,cartas_recomendadas
+cuakes cartas gratis me sirven para unity cup,cartas_recomendadas
+de que se trata el juego,info_general_juego
+que es umamusume,info_general_juego
+como se juega,info_general_juego
+de que va umamusume pretty derby,info_general_juego
+explicame el juego,info_general_juego
+que tipo de juego es umamusume,info_general_juego
+en que consiste el juego,info_general_juego
+como funciona el juego en general,info_general_juego
+"soy nuevo, de que trata esto",info_general_juego
+que se hace en umamusume,info_general_juego
+que es umamusume pretty derby,info_general_juego
+cual es el objetivo del juego,info_general_juego
+de que trata umamusume,info_general_juego
+como empiezo a jugar umamusume,info_general_juego
+resumen del juego,info_general_juego
+que hay que hacer en el juego,info_general_juego
+"q onda con umamusume, que es",info_general_juego
+como se juega umamusume pretty derby,info_general_juego
+de q va el juego,info_general_juego
+explicame como funciona umamusume desde cero,info_general_juego
+que son las umamusume,info_general_juego
+que es esto de entrenar umas,info_general_juego
+en que consiste el modo carrera,info_general_juego
+hablame del juego,info_general_juego
+"oye que es el juego este, de que trata",info_general_juego
+me explicas de que va el juego y como se juega,info_general_juego
+"nunca he jugado umamusume, que tengo que hacer",info_general_juego
+cuentame de que trata umamusume,info_general_juego
+es un juego de carreras o de gestion,info_general_juego
+de q trata este juego de las chicas caballo,info_general_juego
+¿Cómo funciona URA Finale?,info_escenario
+¿Cómo funciona el escenario Unity Cup?,info_escenario
+¿Qué es un Spirit Burst?,info_escenario
+¿Cómo se activa la explosión de espíritu?,info_escenario
+¿Cuándo son las carreras de equipo?,info_escenario
+¿Cómo se gana una carrera de equipo en Unity Cup?,info_escenario
+¿Qué son las llamas blancas en los entrenamientos?,info_escenario
+¿Para qué sirve el rango de equipo?,info_escenario
+¿Quién es el rival final de Unity Cup?,info_escenario
+¿Qué son las finales URA?,info_escenario
+¿Cuántas carreras tiene la final de URA?,info_escenario
+¿Cuándo empieza el campamento de verano?,info_escenario
+¿Cómo suben de nivel las instalaciones en URA Finale?,info_escenario
+¿Qué es Happy Meek y por qué me reta a duelos?,info_escenario
+¿Cuál es el límite de stats en Unity Cup?,info_escenario
+que es el extreme spirit burst,info_escenario
+q onda con los duelos contra happy meek,info_escenario
+cuantas umas corren por equipo en la aoharu,info_escenario
+como se forman los equipos en el segundo escenario,info_escenario
+pa q sirve el entrenamiento unity,info_escenario
+que pasa si pierdo una carrera de equipo,info_escenario
+quienes se unen a mi equipo en unity cup,info_escenario
+como funciona el primer escenario paso a paso,info_escenario
+de que trata el escenario ura finale,info_escenario
+¿Cuál escenario me conviene para sacar padres de herencia?,mejor_escenario
+¿Vale la pena pasarme ya a Unity Cup?,mejor_escenario
+¿URA Finale o Unity Cup para una uma de larga distancia?,mejor_escenario
+compara ura finale con unity cup,mejor_escenario
+cual escenario es mejor si tengo pocas cartas ssr,mejor_escenario
+¿Me recomiendas jugar Unity Cup o seguir en URA?,mejor_escenario
+¿Cuándo debo descansar?,entrenamiento_basico
+¿Para qué sirve la energía?,entrenamiento_basico
+¿Qué pasa si entreno con poca energía?,entrenamiento_basico
+¿Qué significa el porcentaje de fallo?,entrenamiento_basico
+¿Cómo subo el ánimo de mi uma?,entrenamiento_basico
+¿Qué es la motivación en el juego?,entrenamiento_basico
+¿Para qué sirve la recreación?,entrenamiento_basico
+¿Cuándo voy a la enfermería?,entrenamiento_basico
+¿Qué hago en cada turno del modo carrera?,entrenamiento_basico
+¿Qué entrenamiento elijo en cada turno?,entrenamiento_basico
+¿Es mejor descansar o salir a pasear?,entrenamiento_basico
+¿Por qué falló mi entrenamiento?,entrenamiento_basico
+¿Qué hago si mi uma tiene mal humor?,entrenamiento_basico
+¿Cómo evito que mi uma se lesione?,entrenamiento_basico
+¿Qué son los niveles de las instalaciones de entrenamiento?,entrenamiento_basico
+¿Qué significan los colores del ánimo?,entrenamiento_basico
+¿Cada cuánto conviene descansar?,entrenamiento_basico
+¿Qué pasa si mi uma tiene una condición negativa?,entrenamiento_basico
+¿Cómo funciona el ciclo de entrenamiento?,entrenamiento_basico
+¿Cuánta energía gasta entrenar?,entrenamiento_basico
+q hago si tengo la energia baja,entrenamiento_basico
+pa q sirve salir de recreacion con la uma,entrenamiento_basico
+cuando conviene ir a la enfermeria,entrenamiento_basico
+"mi uma anda de malas, como le subo el animo",entrenamiento_basico
+cual es un porcentaje de fallo aceptable pa entrenar,entrenamiento_basico
+vale la pena entrenar con 30 de fallo,entrenamiento_basico
+como administro la energia durante la carrera de entrenamiento,entrenamiento_basico
+descanso o entreno wit si tengo poca energia,entrenamiento_basico
+que acciones puedo hacer en un turno,entrenamiento_basico
+por que se me bajo la motivacion despues del evento,entrenamiento_basico
+¿Qué carreras extra me conviene correr?,planificar_carreras
+¿Vale la pena correr carreras que no son objetivo?,planificar_carreras
+¿Cuántas carreras seguidas puedo hacer sin problemas?,planificar_carreras
+¿Qué pasa si corro muchas carreras seguidas?,planificar_carreras
+¿Para qué sirven los fans?,planificar_carreras
+¿Cómo consigo más fans?,planificar_carreras
+¿Qué es una carrera G1?,planificar_carreras
+¿Qué diferencia hay entre una carrera G1 y una G3?,planificar_carreras
+¿Conviene correr carreras opcionales en el primer año?,planificar_carreras
+¿Cuándo es buena idea inscribirse a una carrera extra?,planificar_carreras
+¿Qué gano si corro carreras que no son obligatorias?,planificar_carreras
+¿Qué castigo hay por correr tres veces seguidas?,planificar_carreras
+¿Cuántos fans necesito para mis objetivos?,planificar_carreras
+¿Qué significan los grados de las carreras?,planificar_carreras
+¿Es mejor entrenar o correr una carrera extra?,planificar_carreras
+que carreras opcionales recomiendas,planificar_carreras
+cuantas carreras puedo meter seguidas,planificar_carreras
+pa q sirven los seguidores en el juego,planificar_carreras
+me conviene correr todas las g1,planificar_carreras
+que pasa si no junto suficientes fans,planificar_carreras
+que carreras le sirven a mi uma para ganar fans,planificar_carreras
+conviene correr en verano o entrenar,planificar_carreras
+cuales son las carreras mas importantes del juego,planificar_carreras
+es malo correr muchas carreras,planificar_carreras
+que significa que una carrera sea op o pre op,planificar_carreras
+¿Correr carreras da puntos de habilidad?,planificar_carreras
+¿Cada cuánto debería correr una carrera?,planificar_carreras
+¿Qué tipo de carreras dan más fans?,planificar_carreras
+¿Cómo planeo las carreras de mi uma durante los tres años?,planificar_carreras
+¿Por qué se le brotó la piel a mi uma después de correr tanto?,planificar_carreras
+¿Qué características tiene?,pedir_mas_detalle
+dime sus rasgos principales,pedir_mas_detalle
+¿Qué lo hace especial?,pedir_mas_detalle
+¿y qué tiene de particular?,pedir_mas_detalle
+háblame de sus características,pedir_mas_detalle
+¿cuáles son sus puntos clave?,pedir_mas_detalle
+¿Cómo se entrena a un personaje?,entrenamiento_basico
+explícame cómo entrenar bien,entrenamiento_basico
+¿qué tengo que hacer para entrenar a mi uma?,entrenamiento_basico
+guía rápida para entrenar,entrenamiento_basico
+enséñame a entrenar umas,entrenamiento_basico
+¿Hasta cuánto puede subir un stat?,stats_funcion
+¿cuál es el tope de stats?,stats_funcion
+¿qué valor máximo alcanza la velocidad?,stats_funcion
+límite máximo de las estadísticas,stats_funcion
+¿a cuánto llegan los stats como máximo?,stats_funcion
+¿Qué rango puede sacar mi uma al terminar?,info_general_juego
+¿cuál es la calificación más alta del juego?,info_general_juego
+¿cómo se calcula el rango final?,info_general_juego
+¿qué significa el rango A al final del entrenamiento?,info_general_juego
+¿cómo subo el rating de mi uma?,info_general_juego
+¿Qué habilidades le compro a una escapista?,habilidades_comprar
+skills para pace chaser,habilidades_comprar
+¿qué habilidades necesita una uma de remate?,habilidades_comprar
+¿qué tipos de habilidades existen?,habilidades_comprar
+¿Qué cambia entre un escenario y otro?,mejor_escenario
+compara las mecánicas de los dos escenarios,mejor_escenario
+¿qué distingue a URA Finale de Unity Cup?,mejor_escenario
+¿Qué uma es mejor para larga distancia?,uma_recomendada
+¿Cuál es la mejor uma para carreras de tierra?,uma_recomendada
+¿Qué personaje me recomiendas para sprint?,uma_recomendada
+¿Quién es la mejor escapista?,uma_recomendada
+¿Qué uma corre mejor en distancia media?,uma_recomendada
+recomiéndame una uma para milla,uma_recomendada
+¿qué umas sirven para dirt?,uma_recomendada
+mejor personaje para estilo cierre,uma_recomendada
+¿Cuál uma conviene para end closer?,uma_recomendada
+¿qué uma uso para carreras largas como el Arima?,uma_recomendada
+dame umas buenas para pace chaser,uma_recomendada
+¿Quién destaca en carreras cortas?,uma_recomendada
+¿qué personaje es bueno en pasto y media distancia?,uma_recomendada
+top umas para la milla,uma_recomendada
+¿Qué uma tiene buena aptitud para tierra?,uma_recomendada
+cual uma es buena para late surger,uma_recomendada
+necesito una uma para carreras de 3000 metros,uma_recomendada
+¿qué umas pueden correr en arena?,uma_recomendada
+¿cuál es el personaje más fuerte para sprint?,uma_recomendada
+busco una uma rematadora,uma_recomendada
+¿qué uma escojo si quiero correr la Japan Cup?,uma_recomendada
+umas recomendadas para líder,uma_recomendada
+¿qué personaje elijo para carreras de distancia media?,uma_recomendada
+mejor uma para el estilo escapista en milla,uma_recomendada
+¿quién corre bien en tierra y milla?,uma_recomendada
+¿hay alguna uma buena para larga y que sea líder?,uma_recomendada
+uma ideal para velocidad pura en sprint,uma_recomendada
+¿qué uma me conviene para ganar el Kikuka Sho?,uma_recomendada
+personajes buenos para distancia larga,uma_recomendada
+¿quién es mejor para correr de remate?,uma_recomendada
+¿Para qué sirven los carats?,monedas_gacha
+¿Cómo gano más carats sin pagar?,monedas_gacha
+¿Qué son las monies?,monedas_gacha
+¿Cómo consigo dinero en el juego?,monedas_gacha
+¿De dónde saco puntos de apoyo?,monedas_gacha
+¿Para qué sirven las herraduras doradas?,monedas_gacha
+¿Cómo obtengo herraduras arcoíris?,monedas_gacha
+¿Qué hago con las cartas repetidas que ya no uso?,monedas_gacha
+¿Para qué sirve el Dream Glimmer?,monedas_gacha
+¿Dónde consigo Dream Glimmer?,monedas_gacha
+¿Cómo funcionan las tiradas?,monedas_gacha
+¿Cuántas tiradas necesito para el techo?,monedas_gacha
+¿Hay pity en el gacha?,monedas_gacha
+¿Conviene tirar por personajes o por cartas?,monedas_gacha
+¿Por qué carta vale la pena tirar?,monedas_gacha
+¿Cómo consigo nuevas cartas de soporte?,monedas_gacha
+¿Cómo obtengo nuevos personajes?,monedas_gacha
+¿Qué conviene comprar en la tienda?,monedas_gacha
+¿Qué se puede canjear con herraduras?,monedas_gacha
+¿Hay cartas que regalen gratis?,monedas_gacha
+¿Qué me dan al empezar el juego?,monedas_gacha
+¿Con qué recompensas inicia una cuenta nueva?,monedas_gacha
+¿Qué son los Star Pieces?,monedas_gacha
+¿Cuánto cuesta una tirada de diez?,monedas_gacha
+q son las herraduras plateadas,monedas_gacha
+como farmeo monies rapido,monedas_gacha
+en que gasto mis carats,monedas_gacha
+que son los friend points,monedas_gacha
+como consigo boletos de tirada,monedas_gacha
+¿Con qué cartas empieza un jugador nuevo?,monedas_gacha
+¿Qué es Team Trials?,modos_juego
+¿Cómo funciona el Champions Meeting?,modos_juego
+¿Para qué sirven las carreras diarias?,modos_juego
+¿Qué son las Legend Races?,modos_juego
+¿Cómo compito contra otros jugadores?,modos_juego
+¿Hay modo PvP?,modos_juego
+¿Qué recompensas da Team Trials?,modos_juego
+¿Cada cuánto hay Champions Meeting?,modos_juego
+¿Qué gano en las carreras diarias?,modos_juego
+¿Para qué sirven las carreras de leyenda?,modos_juego
+¿Qué son las Daily Legend Races?,modos_juego
+¿Qué modos de juego hay además del modo carrera?,modos_juego
+¿Puedo jugar contra mis amigos?,modos_juego
+¿Qué es un club?,modos_juego
+¿Para qué sirve unirse a un club?,modos_juego
+¿Cuántas umas necesito para Team Trials?,modos_juego
+¿Cómo subo de clase en Team Trials?,modos_juego
+¿Qué es la Moonlight Sho?,modos_juego
+¿Cuándo se desbloquean las carreras diarias?,modos_juego
+que onda con el champions meeting,modos_juego
+como gano en team trials,modos_juego
+q son los eventos por tiempo limitado,modos_juego
+en que modo uso a mis veteranas,modos_juego
+hay torneos en el juego,modos_juego
+que hago cuando termino de entrenar a mis umas,modos_juego
+como se juega online,modos_juego
+para que sirven los club points,modos_juego
+que premios dan los eventos limitados,modos_juego
+existe ranking contra otros,modos_juego
+que es el modo competitivo,modos_juego
+¿Qué mazo armo si apenas empiezo?,cartas_recomendadas
+dame un mazo con cartas fáciles de conseguir,cartas_recomendadas
+mazo para principiantes sin SSR,cartas_recomendadas
+"acabo de empezar y no tengo cartas buenas, ¿qué uso?",cartas_recomendadas
+¿qué cartas uso si soy novato?,cartas_recomendadas
+arma un deck con cartas baratas,cartas_recomendadas
+¿Mi uma se puede enfermar?,entrenamiento_basico
+¿Cómo curo a mi uma?,entrenamiento_basico
+¿qué hago si mi uma está enferma?,entrenamiento_basico
+¿Qué hago al principio de la carrera?,entrenamiento_basico
+¿Qué priorizo en el año junior?,entrenamiento_basico
+¿en qué me enfoco al comenzar a entrenar?,entrenamiento_basico
+¿Cuántas estrellas deben tener los padres?,herencias
+¿Qué es una uma de 9 estrellas?,herencias
+¿Qué padres me recomiendas?,herencias
+¿Cómo consigo chispas de tres estrellas?,herencias
+¿qué herencia uso si soy nuevo?,herencias
+¿Cuáles son las mecánicas principales?,info_escenario
+¿qué mecánicas tienen los escenarios?,info_escenario
+¿Qué conviene priorizar en Unity Cup?,info_escenario
+¿Cuál es la mejor estrategia para la Unity Cup?,info_escenario
+¿Cuándo conviene entrenar con las llamas?,info_escenario
+¿Con cuántas llamas vale la pena entrenar?,info_escenario
+¿Cuál es el nivel máximo de una carta SSR?,subir_nivel
+¿Hasta qué nivel llega una SR?,subir_nivel
+¿Cuántas copias necesito para el MLB?,subir_nivel
+¿Para qué sirven las estrellas de una uma?,subir_nivel
+¿Cómo le subo estrellas a mi personaje?,subir_nivel
+¿Cuántas Star Pieces necesito para 5 estrellas?,subir_nivel
+¿Qué es el potencial de una uma?,subir_nivel
+¿Cómo subo el potencial a nivel 5?,subir_nivel
+¿Qué son los eventos en el modo carrera?,info_general_juego
+¿Para qué sirven los eventos con opciones?,info_general_juego
+¿Qué significan los rangos de las umas?,info_general_juego
+explícame los pasos para jugar,info_general_juego
+¿Cómo empiezo a jugar?,info_general_juego
+¿Qué carreras G1 hay en el año Classic?,planificar_carreras
+¿Qué carreras corro en el año junior?,planificar_carreras
+dame un calendario de carreras,planificar_carreras
+¿Qué G1 puedo correr en el año senior?,planificar_carreras
+arma un calendario de carreras para mi uma,planificar_carreras
+¿qué carreras grandes hay en el tercer año?,planificar_carreras
+¿Qué es la amistad con las cartas?,cartas_soporte
+¿Cómo subo la amistad de una carta?,cartas_soporte
+¿para qué sirve la barra de amistad?,cartas_soporte
+¿qué significa uma?,info_general_juego
+a qué le llaman uma en este juego,info_general_juego
+¿qué son exactamente las umas?,info_general_juego
+explícame qué es una umamusume,info_general_juego
+¿qué tipo de personaje es una uma?,info_general_juego
+las uma musume qué son,info_general_juego
+qué es eso de las chicas caballo,info_general_juego
+"no sé qué es una uma, explícame",info_general_juego
+¿qué papel tiene Riko Kashimoto en el escenario?,info_escenario
+¿quién entrena a Team Zenith?,info_escenario
+¿contra quién es la final de Unity Cup?,info_escenario
+¿cómo son las carreras por equipos de Unity Cup?,info_escenario
+¿qué pasa en los enfrentamientos de equipo?,info_escenario
+¿qué es la barra de espíritu del equipo?,info_escenario
+explícame cómo se juega el escenario Unity Cup,info_escenario
+pasos para jugar URA Finale,info_escenario
+¿qué son los escenarios del modo carrera?,info_escenario
+¿para qué sirve elegir un escenario?,info_escenario
+¿qué son las estrellas de herencia?,herencias
+explícame qué es una chispa de herencia,herencias
+¿qué significan los sparks de los padres?,herencias
+¿cuántas estrellas azules necesito en los padres?,herencias
+¿qué nivel de estrellas conviene en la herencia?,herencias
+¿para qué sirven los factores de herencia?,herencias
+¿qué condiciones buenas puede tener mi uma?,entrenamiento_basico
+¿qué hace la condición Charming?,entrenamiento_basico
+¿cuáles son los estados negativos y cómo se quitan?,entrenamiento_basico
+¿todas las instalaciones suben en el campamento de verano?,entrenamiento_basico
+¿qué gano jugando Team Trials?,modos_juego
+¿vale la pena jugar Team Trials?,modos_juego
+¿para qué sirven los Friend Points de Team Trials?,modos_juego
+¿hasta qué nivel sube la habilidad única?,subir_nivel
+¿cómo subo el nivel de la habilidad única de mi uma?,subir_nivel
+¿de qué sirve darle estrellas a una uma?,subir_nivel
+¿qué carreras corro con Gold Ship cada año?,planificar_carreras
+¿qué G1 corro en el segundo año?,planificar_carreras
+dame las carreras de todos los años para Tokai Teio,planificar_carreras
+¿qué carreras hago en el tercer año?,planificar_carreras
+"si no tengo esa carta, ¿cuál uso en su lugar?",cartas_recomendadas
+¿qué carta pongo en vez de Kitasan Black?,cartas_recomendadas
+dame alternativas fáciles de conseguir para el mazo,cartas_recomendadas
+¿por cuál cambio las SSR que no tengo?,cartas_recomendadas

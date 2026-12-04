@@ -1,0 +1,99 @@
+texto,real,predicho,confianza
+¿Qué uma elijo si apenas estoy empezando el juego?,uma_facil_entrenar,info_general_juego,1.0
+¿Quién es ideal para un jugador sin experiencia?,uma_facil_entrenar,uma_recomendada,1.0
+¿Qué función cumple cada atributo de mi uma?,stats_funcion,entrenamiento_basico,1.0
+explícame qué es el Wit,stats_funcion,distancias_aptitudes,1.0
+¿Qué es una support card?,cartas_soporte,fuera_dominio,1.0
+¿Qué tipos de cartas existen en el juego?,cartas_soporte,subir_nivel,1.0
+Dime las cartas SSR más fuertes,cartas_recomendadas,cartas_soporte,1.0
+¿Cuánto mide una carrera de sprint?,distancias_aptitudes,recompensas_items,1.0
+¿Qué es el estilo de carrera de una uma?,distancias_aptitudes,uma_recomendada,1.0
+¿Elijo pasto o tierra para mi personaje?,distancia_pista_recomendada,uma_facil_entrenar,1.0
+¿Qué se hace con las bandas que dan en las G1?,recompensas_items,planificar_carreras,1.0
+¿Con qué escenario conviene comenzar?,mejor_escenario,info_escenario,1.0
+¿Qué escenario me enseña mejor el juego?,mejor_escenario,info_escenario,1.0
+¿Para qué escojo padres antes de iniciar la carrera?,herencias,distancias_aptitudes,1.0
+¿Cómo funciona el legado entre personajes?,herencias,entrenamiento_basico,1.0
+¿Qué skills compro para una carrera larga?,habilidades_comprar,recompensas_items,1.0
+¿Cómo mejoro el potencial de mi personaje?,subir_nivel,fuera_dominio,1.0
+¿Qué se necesita para fortalecer a mi uma?,subir_nivel,entrenamiento_basico,1.0
+¿Puedes explicarlo con más detalle?,pedir_mas_detalle,info_general_juego,1.0
+¿Y para el otro escenario es lo mismo?,pedir_mas_detalle,mejor_escenario,1.0
+¿Qué hay?,saludo,pedir_mas_detalle,1.0
+"Te agradezco, me retiro",despedida,monedas_gacha,1.0
+¿Quién descubrió América?,fuera_dominio,info_general_juego,1.0
+¿Cómo apostar en carreras de caballos reales?,fuera_dominio,planificar_carreras,1.0
+¿Cómo es la personalidad de Biwa Hayahide?,info_personaje,info_carta,1.0
+¿Qué bonos tiene Hishi Amazon?,info_carta,info_personaje,1.0
+¿Sakura Bakushin O sirve para alguien que apenas empieza?,uma_facil_entrenar,cartas_recomendadas,1.0
+cual personage recomiendas pa alguien q va empezando,uma_facil_entrenar,recompensas_items,1.0
+q chica caballo es la menos complicada de entrenar,uma_facil_entrenar,distancias_aptitudes,1.0
+cual es la funcion de power en la carrera,stats_funcion,distancias_aptitudes,1.0
+q diferencia hay entre resistencia y velocidad,stats_funcion,distancias_aptitudes,1.0
+q son las tarjetas de soporte y cuantas van en el deck,cartas_soporte,herencias,1.0
+como funcionan los vinculos con las support cards,cartas_soporte,recompensas_items,1.0
+q significan los grados de aptitud de la s a la g,distancias_aptitudes,monedas_gacha,1.0
+cual es la diferencia entre pista turf y dirt,distancias_aptitudes,mejor_escenario,1.0
+"cuantos metros son sprint, mile, media y larga",distancias_aptitudes,info_escenario,1.0
+como funcionan los relojes despertadores cuando pierdes,recompensas_items,subir_nivel,1.0
+q utilidad tienen los zapatos q caen en las carreras,recompensas_items,habilidades_comprar,1.0
+q premios dan al ganar carreras objetivo,recompensas_items,planificar_carreras,1.0
+es mejor comprar skills doradas o varias normales,habilidades_comprar,monedas_gacha,1.0
+como se rompe el limite de nivel de las cartas,subir_nivel,cartas_soporte,1.0
+con q materiales subo el potencial de una uma,subir_nivel,distancia_pista_recomendada,1.0
+pa q sirven las copias repetidas de una carta de soporte,subir_nivel,cartas_recomendadas,1.0
+como subo de nivel mis personajes fuera de carrera,subir_nivel,recompensas_items,1.0
+pasame la ficha de Taiki Shuttle,info_personaje,info_carta,1.0
+profundiza un poco mas en eso porfa,pedir_mas_detalle,entrenamiento_basico,1.0
+me puedes dar otro ejemplo de eso,pedir_mas_detalle,entrenamiento_basico,1.0
+explicamelo mas a detalle,pedir_mas_detalle,info_general_juego,1.0
+y eso como aplica en el otro escenario,pedir_mas_detalle,mejor_escenario,1.0
+"buenos dias, vengo a preguntar sobre umas",saludo,uma_facil_entrenar,1.0
+recomiendame un juego parecido a zelda,fuera_dominio,pedir_mas_detalle,1.0
+como se hace arroz blanco,fuera_dominio,pedir_mas_detalle,1.0
+cuantos planetas tiene el sistema solar,fuera_dominio,info_escenario,1.0
+que personaje me recomiendas para ganar facil siendo novato,uma_facil_entrenar,fuera_dominio,1.0
+cual uma es menos exigente con los stats para empezar,uma_facil_entrenar,entrenamiento_basico,1.0
+en que afecta tener poca inteligencia durante la carrera,stats_funcion,recompensas_items,1.0
+que diferencia practica hay entre resistencia y coraje,stats_funcion,distancias_aptitudes,1.0
+que beneficios da entrenar junto a tus cartas de apoyo,cartas_soporte,monedas_gacha,1.0
+que diferencia hay entre correr en pasto y correr en arena,distancias_aptitudes,planificar_carreras,1.0
+como influye la letra de aptitud en la velocidad de mi uma,distancias_aptitudes,entrenamiento_basico,1.0
+que estilo de carrera le conviene mas a Rice Shower,distancia_pista_recomendada,info_personaje,1.0
+para que sirven los zapatos y bandas que gano compitiendo,recompensas_items,fuera_dominio,1.0
+que necesito para mejorar el potencial de mi personaje,subir_nivel,stats_funcion,1.0
+que bonos ofrece Marvelous Sunday sr a nivel maximo,info_carta,info_personaje,1.0
+puedes profundizar un poco mas en ese punto,pedir_mas_detalle,uma_facil_entrenar,1.0
+explicamelo con otro ejemplo por favor,pedir_mas_detalle,monedas_gacha,1.0
+que tal bot me puedes ayudar con umamusume,saludo,info_general_juego,1.0
+tengo el corazon roto porque no me hace caso,fuera_dominio,pedir_mas_detalle,1.0
+cual es la receta para hacer tacos al pastor,fuera_dominio,uma_facil_entrenar,1.0
+cuentame algo de la historia de Biwa Hayahide,info_personaje,info_carta,1.0
+cual es el mejor mazo para entrenar a una uma de estilo pace,cartas_recomendadas,herencias,1.0
+cuentame en que consiste el modo carrera de este juego,info_general_juego,distancias_aptitudes,1.0
+¿Contra quién es la última carrera de equipo?,info_escenario,distancias_aptitudes,1.0
+¿Cómo es la final del escenario URA?,info_escenario,mejor_escenario,1.0
+¿En qué meses es el campamento de verano?,info_escenario,entrenamiento_basico,1.0
+cuantas carreras hay que ganar en un enfrentamiento de equipos,info_escenario,planificar_carreras,1.0
+que tope de stats tiene ura finale,info_escenario,stats_funcion,1.0
+¿Cuándo es buen momento para descansar?,entrenamiento_basico,saludo,1.0
+¿Cómo mejoro la motivación de mi personaje?,entrenamiento_basico,fuera_dominio,1.0
+¿Cuál es el límite de carreras consecutivas recomendado?,planificar_carreras,distancias_aptitudes,1.0
+¿Qué son los fans en Umamusume?,planificar_carreras,info_general_juego,1.0
+¿Qué tan importante es una G1?,planificar_carreras,modos_juego,1.0
+vale la pena meterme a carreras extra en el segundo año,planificar_carreras,recompensas_items,1.0
+que categorias de carrera existen,planificar_carreras,recompensas_items,1.0
+¿Qué personaje elijo para tierra?,uma_recomendada,monedas_gacha,1.0
+dime una buena escapista,uma_recomendada,saludo,1.0
+¿qué uma es fuerte en distancias largas?,uma_recomendada,info_general_juego,1.0
+mejor uma de milla,uma_recomendada,entrenamiento_basico,1.0
+¿Cómo junto monies?,monedas_gacha,info_general_juego,1.0
+¿Para qué es el glimmer?,monedas_gacha,fuera_dominio,1.0
+¿Por cuáles cartas conviene tirar al empezar?,monedas_gacha,cartas_recomendadas,1.0
+¿Qué conviene canjear en la tienda?,monedas_gacha,distancia_pista_recomendada,1.0
+¿Qué es el CM?,modos_juego,fuera_dominio,1.0
+¿Para qué sirven las Legend Races?,modos_juego,cartas_soporte,1.0
+¿Qué otros modos tiene el juego?,modos_juego,monedas_gacha,1.0
+¿De qué sirve estar en un club?,modos_juego,distancia_pista_recomendada,1.0
+¿Cuándo hay torneos?,modos_juego,fuera_dominio,1.0
+¿qué dan los eventos limitados?,modos_juego,subir_nivel,1.0

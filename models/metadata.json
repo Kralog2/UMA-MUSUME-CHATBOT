@@ -1,0 +1,64 @@
+{
+  "modelo_seleccionado": "mlp",
+  "criterio": "mayor F1 macro promedio en validación cruzada estratificada de 5 particiones sobre train",
+  "comparacion_cv": [
+    {
+      "modelo": "mlp",
+      "mejores_parametros": "{\"alpha\": \"0.01\", \"hidden_layer_sizes\": \"(128,)\", \"representacion\": \"palabras+caracteres\"}",
+      "cv_f1_macro": 0.7550460445629612,
+      "cv_f1_macro_std": 0.022374960728224903,
+      "cv_accuracy": 0.7685393258426967,
+      "cv_accuracy_std": 0.019910163086145315,
+      "tiempo_entrenamiento_s": 12.531256341934204
+    },
+    {
+      "modelo": "arbol",
+      "mejores_parametros": "{\"class_weight\": \"balanced\", \"criterion\": \"gini\", \"max_depth\": \"None\", \"min_samples_leaf\": \"1\", \"representacion\": \"palabras+caracteres\"}",
+      "cv_f1_macro": 0.48861423949381333,
+      "cv_f1_macro_std": 0.04144973619766379,
+      "cv_accuracy": 0.5044943820224719,
+      "cv_accuracy_std": 0.04928474651564338,
+      "tiempo_entrenamiento_s": 0.24433021545410155
+    }
+  ],
+  "umbral_confianza": 0.41,
+  "margen_ambiguedad": 0.15,
+  "oof_accuracy": 0.7685393258426966,
+  "oof_errores_bajo_umbral": 0.44660194174757284,
+  "oof_correctas_bajo_umbral": 0.049707602339181284,
+  "oof_ambiguas": 0.020224719101123594,
+  "clases": [
+    "cartas_recomendadas",
+    "cartas_soporte",
+    "despedida",
+    "distancia_pista_recomendada",
+    "distancias_aptitudes",
+    "entrenamiento_basico",
+    "fuera_dominio",
+    "habilidades_comprar",
+    "herencias",
+    "info_carta",
+    "info_escenario",
+    "info_general_juego",
+    "info_personaje",
+    "mejor_escenario",
+    "modos_juego",
+    "monedas_gacha",
+    "pedir_mas_detalle",
+    "planificar_carreras",
+    "recompensas_items",
+    "saludo",
+    "stats_funcion",
+    "subir_nivel",
+    "uma_facil_entrenar",
+    "uma_recomendada"
+  ],
+  "n_train": 890,
+  "fecha": "2026-12-01T17:47:44",
+  "versiones": {
+    "python": "3.13.18",
+    "scikit-learn": "1.9.1",
+    "numpy": "2.5.3",
+    "pandas": "3.0.5"
+  }
+}

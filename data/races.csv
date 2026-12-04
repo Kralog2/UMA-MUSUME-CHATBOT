@@ -1,0 +1,27 @@
+race_id,carrera,alias,grado,pista,distancia_m,categoria,año,mes
+asahi_hai_fs,Asahi Hai Futurity Stakes,asahi hai|asahi hai fs|futurity,G1,turf,1600,mile,Junior,diciembre
+hanshin_jf,Hanshin Juvenile Fillies,hanshin jf|hanshin juvenile,G1,turf,1600,mile,Junior,diciembre
+hopeful_stakes,Hopeful Stakes,hopeful|hopeful s,G1,turf,2000,medium,Junior,diciembre
+oka_sho,Oka Sho,oka sho,G1,turf,1600,mile,Classic,abril
+satsuki_sho,Satsuki Sho,satsuki sho|satsuki,G1,turf,2000,medium,Classic,abril
+nhk_mile_cup,NHK Mile Cup,nhk mile|nhk mile cup|nhk,G1,turf,1600,mile,Classic,mayo
+japanese_oaks,Japanese Oaks (Yushun Himba),oaks|japanese oaks|yushun himba,G1,turf,2400,medium,Classic,mayo
+japanese_derby,Japanese Derby (Tokyo Yushun),derby|japanese derby|derby japones|tokyo yushun,G1,turf,2400,medium,Classic,mayo
+japan_dirt_derby,Japan Dirt Derby,japan dirt derby|dirt derby,G1,dirt,2000,medium,Classic,julio
+shuka_sho,Shuka Sho,shuka sho|shuka,G1,turf,2000,medium,Classic,octubre
+kikuka_sho,Kikuka Sho,kikuka sho|kikuka,G1,turf,3000,long,Classic,octubre
+yasuda_kinen,Yasuda Kinen,yasuda kinen|yasuda,G1,turf,1600,mile,Classic y Senior,junio
+takarazuka_kinen,Takarazuka Kinen,takarazuka kinen|takarazuka,G1,turf,2200,medium,Classic y Senior,junio
+sprinters_stakes,Sprinters Stakes,sprinters stakes|sprinters,G1,turf,1200,sprint,Classic y Senior,septiembre
+tenno_sho_autumn,Tenno Sho (Otoño),tenno sho otono|tenno sho autumn|tenno sho de otono,G1,turf,2000,medium,Classic y Senior,octubre
+qe2_cup,Queen Elizabeth II Cup,queen elizabeth|queen elizabeth ii cup|qe2,G1,turf,2200,medium,Classic y Senior,noviembre
+mile_championship,Mile Championship,mile championship|mile cs,G1,turf,1600,mile,Classic y Senior,noviembre
+japan_cup,Japan Cup,japan cup,G1,turf,2400,medium,Classic y Senior,noviembre
+champions_cup,Champions Cup,champions cup,G1,dirt,1800,mile,Classic y Senior,diciembre
+arima_kinen,Arima Kinen,arima kinen|arima,G1,turf,2500,long,Classic y Senior,diciembre
+tokyo_daishoten,Tokyo Daishoten,tokyo daishoten|daishoten,G1,dirt,2000,medium,Classic y Senior,diciembre
+february_stakes,February Stakes,february stakes|february,G1,dirt,1600,mile,Senior,febrero
+takamatsunomiya_kinen,Takamatsunomiya Kinen,takamatsunomiya kinen|takamatsunomiya,G1,turf,1200,sprint,Senior,marzo
+osaka_hai,Osaka Hai,osaka hai,G1,turf,2000,medium,Senior,abril
+tenno_sho_spring,Tenno Sho (Primavera),tenno sho primavera|tenno sho spring|tenno sho de primavera,G1,turf,3200,long,Senior,abril-mayo
+victoria_mile,Victoria Mile,victoria mile,G1,turf,1600,mile,Senior,mayo

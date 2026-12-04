@@ -1,0 +1,22 @@
+texto,real,predicho,confianza
+como influye la letra de aptitud en la velocidad de mi uma,distancias_aptitudes,stats_funcion,0.867
+¿Qué función cumple cada atributo de mi uma?,stats_funcion,entrenamiento_basico,0.807
+¿Qué son los fans en Umamusume?,planificar_carreras,info_general_juego,0.759
+¿Y para el otro escenario es lo mismo?,pedir_mas_detalle,mejor_escenario,0.751
+¿Qué bonos tiene Hishi Amazon?,info_carta,info_personaje,0.75
+¿Cómo es la personalidad de Biwa Hayahide?,info_personaje,info_carta,0.676
+que diferencia hay entre correr en pasto y correr en arena,distancias_aptitudes,planificar_carreras,0.614
+¿Qué hay?,saludo,modos_juego,0.584
+¿Quién es ideal para un jugador sin experiencia?,uma_facil_entrenar,uma_recomendada,0.539
+¿Qué es el CM?,modos_juego,info_general_juego,0.471
+¿Qué tipos de cartas existen en el juego?,cartas_soporte,info_general_juego,0.401
+¿Sakura Bakushin O sirve para alguien que apenas empieza?,uma_facil_entrenar,info_personaje,0.4
+¿Quién descubrió América?,fuera_dominio,uma_recomendada,0.341
+recomiendame un juego parecido a zelda,fuera_dominio,info_general_juego,0.317
+tengo el corazon roto porque no me hace caso,fuera_dominio,pedir_mas_detalle,0.315
+como se hace arroz blanco,fuera_dominio,entrenamiento_basico,0.299
+"buenas, necesito una mano con el juego",saludo,info_general_juego,0.289
+que categorias de carrera existen,planificar_carreras,distancias_aptitudes,0.263
+¿Qué se necesita para fortalecer a mi uma?,subir_nivel,entrenamiento_basico,0.261
+cuantos planetas tiene el sistema solar,fuera_dominio,herencias,0.225
+¿Cuál es el límite de carreras consecutivas recomendado?,planificar_carreras,info_escenario,0.225

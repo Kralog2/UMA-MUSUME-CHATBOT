@@ -1,0 +1,3 @@
+modelo,mejores_parametros,cv_f1_macro,cv_f1_macro_std,cv_accuracy,cv_accuracy_std,tiempo_entrenamiento_s
+mlp,"{""alpha"": ""0.01"", ""hidden_layer_sizes"": ""(128,)"", ""representacion"": ""palabras+caracteres""}",0.7550460445629612,0.022374960728224903,0.7685393258426967,0.019910163086145315,12.531256341934204
+arbol,"{""class_weight"": ""balanced"", ""criterion"": ""gini"", ""max_depth"": ""None"", ""min_samples_leaf"": ""1"", ""representacion"": ""palabras+caracteres""}",0.48861423949381333,0.04144973619766379,0.5044943820224719,0.04928474651564338,0.24433021545410155
